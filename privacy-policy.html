@@ -54,11 +54,28 @@
     <ul>
       <li>майстри салону — в обсязі, потрібному для надання послуги;</li>
       <li>CleverBOX — CRM-система для ведення записів і бази клієнтів;</li>
+      <li>DigitalOcean — хостинг сервера застосунку BLUR Direct (Франкфурт, Німеччина, ЄС);</li>
+      <li>OpenRouter і постачальник AI-моделі, до якого він передає запит, — лише для чернеток відповідей (див. розділ 4.1);</li>
       <li>Meta Platforms (Instagram, Facebook, Messenger) і Telegram — платформи, через які ви з нами листуєтеся;</li>
       <li>підрядники, які технічно обслуговують наші системи, — лише за договором і з дотриманням конфіденційності;</li>
       <li>державні органи — у випадках, передбачених законом.</li>
     </ul>
     <p>Деякі з цих сервісів можуть зберігати дані на серверах за межами України. Ми користуємося лише сервісами, які забезпечують належний захист даних.</p>
+
+    <h2 id="blur-direct-uk">4.1. Повідомлення в Instagram Direct і застосунок BLUR Direct</h2>
+    <p>На повідомлення в Instagram-акаунт салону <a href="https://www.instagram.com/blur.beautyspace/" target="_blank" rel="noopener">@blur.beautyspace</a> відповідають працівники салону через внутрішній застосунок <strong>BLUR Direct</strong>, підключений до Instagram Messaging API (Meta). Застосунок доступний лише працівникам салону й не надається іншим компаніям чи публіці.</p>
+    <p><strong>Які дані отримує застосунок:</strong> ваше ім'я користувача в Instagram, ідентифікатор Instagram (у межах нашого застосунку), фото профілю, повідомлення у вашому діалозі з нами та час їх надсилання. Якщо ви наш клієнт, працівник також бачить вашу картку в CRM (ім'я, телефон, записи). Ми не отримуємо ваш пароль, контакти чи листування з іншими акаунтами.</p>
+    <p><strong>Для чого:</strong> щоб читати ваші повідомлення й відповідати на них, допомагати із записом, перенесенням і скасуванням візиту.</p>
+    <p><strong>Чернетки відповідей (AI):</strong> щоб відповідати швидше, застосунок може запропонувати працівнику чернетку відповіді. Для цього останні повідомлення діалогу та інформація про наші послуги й вільний час передаються постачальнику AI-моделі через OpenRouter. Кожну чернетку переглядає працівник і сам вирішує, що надіслати: <strong>жодне повідомлення не надсилається вам автоматично</strong>. Постачальник обробляє ці дані лише для того, щоб повернути чернетку.</p>
+    <p><strong>Скільки зберігається:</strong></p>
+    <ul>
+      <li>повідомлення залишаються в Instagram; наш сервер читає їх, коли працівник відкриває діалог, і тримає лише тимчасово в пам'яті;</li>
+      <li>записи про чернетки (текст діалогу, переданий для чернетки, і сама чернетка) зберігаються до 90 днів для контролю якості, після чого видаляються;</li>
+      <li>технічні журнали формування чернеток видаляються через 7 днів;</li>
+      <li>коли Instagram повідомляє сервер про нове повідомлення (вебхук), ми зберігаємо лише факт зміни діалогу, без тексту повідомлення.</li>
+    </ul>
+    <p>Дані з Instagram не використовуються для реклами, не продаються й не використовуються для створення профілів. Застосунок не призначений для дітей до 16 років.</p>
+    <p>Видалити дані можна, написавши нам в Instagram Direct або на email «Видаліть мої дані» з вашим іменем користувача в Instagram. Детальніше — на сторінці <a href="data-deletion.html">«Видалення даних»</a>.</p>
 
 
     <h2>5. Скільки ми зберігаємо дані</h2>
@@ -123,11 +140,28 @@
     <ul>
       <li>salon specialists, to the extent needed to provide the service;</li>
       <li>CleverBOX, our CRM and booking system;</li>
+      <li>DigitalOcean, hosting for the BLUR Direct server (Frankfurt, Germany, EU);</li>
+      <li>OpenRouter and the AI model provider it routes requests to, only for suggested replies (see section 4.1);</li>
       <li>Meta Platforms (Instagram, Facebook, Messenger) and Telegram, the platforms you use to message us;</li>
       <li>contractors who maintain our systems, under contract and confidentiality obligations;</li>
       <li>public authorities, where required by law.</li>
     </ul>
     <p>Some of these services may store data outside Ukraine.</p>
+
+    <h2 id="blur-direct">4.1. Instagram Direct messages and the BLUR Direct app</h2>
+    <p>Messages sent to the salon's Instagram account <a href="https://www.instagram.com/blur.beautyspace/" target="_blank" rel="noopener">@blur.beautyspace</a> are answered by salon staff through <strong>BLUR Direct</strong>, an internal app connected to the Instagram Messaging API (Meta). The app is used only by our staff and is not offered to other businesses or the public.</p>
+    <p><strong>Data the app receives:</strong> your Instagram username, an Instagram-scoped user ID, your profile picture, and the messages in your conversation with us with their timestamps. If you are our client, staff also see your client record in our CRM (name, phone number, appointments). We do not receive your password, your contacts, or any conversations that are not with our account.</p>
+    <p><strong>Why:</strong> to read and answer your messages and to help you book, change or cancel appointments.</p>
+    <p><strong>Suggested replies (AI):</strong> to help staff answer faster, the app can suggest a draft reply. To create it, the recent text of your conversation and relevant information about our services and available times are sent to an AI language model provider through OpenRouter. A staff member reviews every suggestion and decides what to send; <strong>no message is sent to you automatically</strong>. The provider processes this data only to return the suggestion.</p>
+    <p><strong>How long we keep it:</strong></p>
+    <ul>
+      <li>Instagram messages stay in Instagram. Our server reads them when staff open a conversation and keeps them only temporarily in memory;</li>
+      <li>records of suggested replies (the conversation text sent for the suggestion and the draft) are kept for up to 90 days for quality control and then deleted;</li>
+      <li>technical records of how a suggestion was produced are deleted after 7 days;</li>
+      <li>when Instagram notifies our server about a new message (webhook), we keep only the fact that a conversation changed, not the message text.</li>
+    </ul>
+    <p>Instagram data is not used for advertising, is not sold, and is not used to build profiles. The app is not directed to children under 16.</p>
+    <p>To delete your data, send "Delete my data" with your Instagram username to our Instagram account or by email. See <a href="data-deletion.html#en">Data Deletion</a>.</p>
 
 
     <h2>5. Retention</h2>
