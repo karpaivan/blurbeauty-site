@@ -31,6 +31,10 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 500; letter-spacing: .12em; }
 .brand img { height: 32px; width: auto; }
 .brand .wordmark { height: 22px; }
+.brand-icon { transition: opacity .7s ease, filter .7s ease; }
+body.has-slogan .brand-icon { opacity: 0; filter: blur(10px); }
+body.has-slogan.slogan-out .brand-icon { opacity: 1; filter: blur(0); }
+@media (prefers-reduced-motion: reduce) { .brand-icon { transition: none; } }
 .hero .slogan { width: min(720px, 92%); height: auto; margin: 0 auto 32px; display: block; mix-blend-mode: multiply; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 nav a { margin-left: 20px; text-decoration: none; font-size: 14px; color: var(--muted); }

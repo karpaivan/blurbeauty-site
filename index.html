@@ -14,7 +14,7 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#"><img src="assets/logo.png" alt=""><img class="wordmark" src="assets/wordmark.png" alt="BLUR Beauty Space"></a>
+    <a class="brand" href="#"><img class="brand-icon" src="assets/logo.png" alt=""><img class="wordmark" src="assets/wordmark.png" alt="BLUR Beauty Space"></a>
     <nav>
       <a href="#prices">Послуги</a>
       <a href="#contacts">Контакти</a>
@@ -232,5 +232,15 @@
     <div><a href="privacy-policy.html">Політика конфіденційності / Privacy Policy</a><a href="data-deletion.html">Видалення даних / Data Deletion</a></div>
   </div>
 </footer>
+<script>
+  (function () {
+    var slogan = document.querySelector('.hero .slogan');
+    if (!slogan || !('IntersectionObserver' in window)) return;
+    document.body.classList.add('has-slogan');
+    new IntersectionObserver(function (entries) {
+      document.body.classList.toggle('slogan-out', !entries[0].isIntersecting);
+    }, { rootMargin: '-64px 0px 0px 0px' }).observe(slogan);
+  })();
+</script>
 </body>
 </html>
