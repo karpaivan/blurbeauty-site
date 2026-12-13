@@ -42,6 +42,7 @@ nav a:hover { color: var(--ink); }
 
 .hero { padding-top: 96px; padding-bottom: 80px; text-align: center; }
 .hero .hero-title { font-weight: 400; font-size: 15px; line-height: 1.7; letter-spacing: .18em; text-transform: uppercase; color: var(--ink); max-width: 620px; margin: 0 auto; }
+.hero .hero-address { display: block; margin-top: 4px; font-size: 12px; letter-spacing: .16em; color: var(--muted); }
 .hero .hero-services { margin-top: 28px; color: var(--muted); }
 .hero p { max-width: 560px; margin-left: auto; margin-right: auto; }
 .btn {
@@ -129,3 +130,4 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 64px 0; }
   footer .wrap { flex-direction: column; }
   footer a { display: inline-block; margin: 4px 16px 4px 0; }
 }
+.nowrap { white-space: nowrap; }
