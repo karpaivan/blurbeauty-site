@@ -31,7 +31,7 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 500; letter-spacing: .12em; }
 .brand img { height: 32px; width: auto; }
 .brand .wordmark { height: 22px; }
-.hero .slogan { width: min(560px, 90%); height: auto; margin: 0 auto 32px; display: block; mix-blend-mode: multiply; }
+.hero .slogan { width: min(720px, 92%); height: auto; margin: 0 auto 32px; display: block; mix-blend-mode: multiply; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 nav a { margin-left: 20px; text-decoration: none; font-size: 14px; color: var(--muted); }
 nav a:hover { color: var(--ink); }
