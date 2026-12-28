@@ -61,6 +61,7 @@ h3 { font-weight: 500; font-size: 18px; margin: 32px 0 12px; }
 .card.terracotta { background: var(--terracotta); }
 .card.lavender { background: var(--lavender); }
 .card h3 { margin-top: 0; font-size: 22px; font-weight: 400; }
+.card .desc { margin: 0 0 14px; font-size: 14px; }
 .card h4 { margin: 20px 0 6px; font-weight: 500; font-size: 15px; }
 .row { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; padding: 3px 0; }
 .row span:last-child { white-space: nowrap; }
@@ -75,6 +76,7 @@ h3 { font-weight: 500; font-size: 18px; margin: 32px 0 12px; }
 footer { padding: 40px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; }
 footer a { margin-right: 16px; }
+.liqpay { display: block; box-sizing: content-box; height: 20px; width: auto; padding: 14px 18px; background: #fff; border-radius: 4px; }
 
 .doc { padding-top: 48px; padding-bottom: 80px; }
 .doc p, .doc li { max-width: 720px; }
